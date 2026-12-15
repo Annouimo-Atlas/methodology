@@ -1,6 +1,6 @@
 ["."]
 name = "方法论"
-method = "人的协作组织 · AI 的协作方法"
+description = "人的协作组织 · AI 的协作方法"
 columns = ["软件开发", "学习与研究"]
 files."README.md" = { name = "协作组织与管理" }
 files."AGENTS.md" = { name = "通用 AI 协作方法" }

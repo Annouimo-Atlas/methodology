@@ -43,3 +43,7 @@ AI 根据人的实际目标、已有认识和疑问，明确当前要解决的�
 阶段研究总结与正式成果的职责不同。正式成果表达当前有效的认识，阶段总结用于回顾和接续研究历程。结束一轮研究对话或准备交接时，按人的主动要求编写阶段总结，遵循通用约定的记录位置与组织方式。
 
 一次阶段总结可以涉及多个问题或专题，也可以发生在研究尚未完成时，不需要与每次独立复述或成果整理一一对应。
+
+## 实践参考
+
+[电推进研究的专题目录](https://github.com/Annouimo/electric-propulsion-lab/tree/main/projects)展示了正式成果与局部探索材料的实际组织方式，[阶段研究记录](https://github.com/Annouimo/electric-propulsion-lab/tree/main/records)保留了研究历程。该项目的专题结构与实验要求并非所有学习活动的通用模板。个人研究空间的最小起点可参考 [research](https://github.com/Annouimo-Atlas/research)。

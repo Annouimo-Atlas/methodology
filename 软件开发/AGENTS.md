@@ -37,3 +37,7 @@ AI 自主开展测试和必要的运行验证，按通用约定组织 Git 提交
 清理失效的临时交接材料，按通用约定在阶段收尾提交中更新语义节点（如项目采用语义阶段）。按项目约定及人工授权执行合并或发布；未经授权不执行正式发布或高风险生产操作，预览不得越过生产数据与权限边界。
 
 一轮建设结束后，不自行预设新功能或扩大工程范围，根据后续实际需求继续维护。
+
+## 实践参考
+
+项目级约定可参考 [Folio 的 AGENTS.md](https://github.com/Annouimo/Folio/blob/main/AGENTS.md)；工程职责与阶段成果的组织可参考 [Arbor](https://github.com/Annouimo/Arbor) 及其[阶段记录](https://github.com/Annouimo/Arbor/tree/main/records)。按当前工程实际需要选择，不复制其他项目特有要求。
