@@ -1,0 +1,15 @@
+["."]
+name = "方法论"
+method = "实践归纳 · 当前有效认识"
+columns = ["软件开发", "学习与研究"]
+files."AGENTS.md" = { name = "通用 AI 协作约定" }
+
+["软件开发"]
+name = "软件开发"
+method = "真实成果 · 自主实现 · 体验与审核"
+files."AI 协作方法.md" = { name = "软件开发中的 AI 协作" }
+
+["学习与研究"]
+name = "学习与研究"
+method = "对话探索 · 独立复述 · 知识建设"
+files."AI 协作方法.md" = { name = "学习与研究中的 AI 协作" }
