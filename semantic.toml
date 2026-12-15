@@ -4,7 +4,6 @@ method = "人的协作组织 · AI 的协作方法"
 columns = ["软件开发", "学习与研究"]
 files."README.md" = { name = "协作组织与管理" }
 files."AGENTS.md" = { name = "通用 AI 协作方法" }
-files."协作方法说明.md" = { name = "协作方法说明", method = "实践背景与原项目记录" }
 
 ["软件开发"]
 name = "软件开发"
