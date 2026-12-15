@@ -13,3 +13,7 @@ files."AI 协作方法.md" = { name = "软件开发中的 AI 协作" }
 name = "学习与研究"
 method = "对话探索 · 独立复述 · 知识建设"
 files."AI 协作方法.md" = { name = "学习与研究中的 AI 协作" }
+
+["records"]
+name = "阶段研究记录"
+leaf = true
