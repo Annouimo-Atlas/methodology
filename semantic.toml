@@ -5,7 +5,6 @@ columns = ["软件开发", "学习与研究"]
 files."README.md" = { name = "协作组织与管理" }
 files."AGENTS.md" = { name = "通用 AI 协作方法" }
 files."语义标注.md" = { name = "语义标注", description = "文件树与阶段标注的按需维护说明" }
-files."纪要.md" = { name = "纪要", description = "按需阅读的写作与归档约定及示例" }
 
 ["软件开发"]
 name = "软件开发"
