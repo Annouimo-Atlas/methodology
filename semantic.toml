@@ -4,6 +4,7 @@ description = "人的协作组织 · AI 的协作方法"
 columns = ["软件开发", "学习与研究"]
 files."README.md" = { name = "协作组织与管理" }
 files."AGENTS.md" = { name = "通用 AI 协作方法" }
+files."记录.md" = { name = "记录", description = "跨客户端保存协作过程，按活动主线增量整理" }
 files."语义标注.md" = { name = "语义标注", description = "文件树与阶段标注的按需维护说明" }
 
 ["软件开发"]
@@ -15,5 +16,5 @@ name = "学习与研究"
 files."AGENTS.md" = { name = "学习与研究中的 AI 协作" }
 
 ["records"]
-name = "阶段研究记录"
+name = "记录"
 leaf = true
