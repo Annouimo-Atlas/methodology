@@ -18,3 +18,7 @@ files."AGENTS.md" = { name = "学习与研究中的 AI 协作" }
 ["records"]
 name = "记录"
 leaf = true
+
+["视觉表达"]
+name = "视觉表达经验"
+description = "按真实案例积累数学可视化及 PPT 制作经验，按需阅读"

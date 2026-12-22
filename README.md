@@ -34,6 +34,8 @@ AI 随协作进展分阶段保存[记录](记录.md)。以后即使换了客户�
 
 以下引用真实建设成果，按实际需要阅读，不作为统一目录模板或另一套规范。
 
+视觉表达经验（初稿）：[数学可视化](视觉表达/数学可视化经验.md) · [PPT 制作](视觉表达/PPT制作经验.md)，来自自由学习启动会的真实案例，按需引用并随实践完善。
+
 - [methodology](https://github.com/Annouimo-Atlas/methodology)：简单的仓库组织、[语义文件树](semantic.toml)与[阶段标注](commits.toml)。
 - [Arbor](https://github.com/Annouimo/Arbor)：原生应用的工程职责划分、[工程语义文件树](https://github.com/Annouimo/Arbor/blob/main/semantic.toml)及[阶段建设记录](https://github.com/Annouimo/Arbor/blob/main/records/2026-12-14-arbor-0.3.md)。
 - [Folio](https://github.com/Annouimo/Folio/blob/main/AGENTS.md)：引用通用方法后，项目约定集中保留编辑器特有要求。
